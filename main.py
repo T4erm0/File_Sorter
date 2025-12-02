@@ -2,7 +2,6 @@ import os
 from pathlib import Path
 import shutil
 
-
 #Get the file they want to organize
 directory_path = Path(input("Full File Directory Path: "))
 
